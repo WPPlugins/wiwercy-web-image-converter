@@ -1,0 +1,12 @@
+#toplevel_page_wiwercy-web-image-converter .wp-menu-image img {
+    width: 17px !important;
+    height: 17px !important;
+    padding: 8px 0 0 !important;
+    margin: 0 !important;
+    object-fit: contain;
+    opacity: .78;
+}
+#toplevel_page_wiwercy-web-image-converter.current .wp-menu-image img,
+#toplevel_page_wiwercy-web-image-converter:hover .wp-menu-image img {
+    opacity: 1;
+}
