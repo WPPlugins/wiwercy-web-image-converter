@@ -1,0 +1,1322 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Wiwercy Web Image Converter 0.9.1\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-11 00:00+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: wiwercy-web-image-converter\n"
+
+#: includes/class-wwic-i18n.php
+msgid " · family 1:1"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid " but could not delete the original file. Check filesystem permissions."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid " conversion would not be smaller ("
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid " file"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid " file is missing or unreadable."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid " files"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid " images. A limitation in one backend does not block another compatible backend."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid " into place."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid " managed file(s) 1:1 to "
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid " post/page reference(s)."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid " replaced source file(s) could not be deleted."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid " via "
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid " Warning: "
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid " WordPress image-edit backup file(s) were protected and left untouched."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "; WordPress kept the original file."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "· crop"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "· proportional"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "(empty)"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "(execution functions disabled)"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "); original source family kept. No extra theme sizes were generated."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "[Suppressed PHP output:"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "● Active"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "● Check failed"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "● Check server"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "● No"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "● Paused"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "● Ready"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "● Ready to optimize images"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "● Setup needs attention"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "● Up to date"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "● Update available"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "● Write"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "● Yes"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "♥ Support development"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "♥ Support this free plugin"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "A quality preview is not available yet."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "A simple readiness check for image conversion on this WordPress site."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "A simple, read-only view of image storage. This page never deletes, moves or repairs files."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "About Wiwercy"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Active"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Advanced engine settings"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "After"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "All files in uploads"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "All formats"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "All sources"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "All statuses"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "At least one selected conversion backend can create "
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "At least one source type is required. JPEG was enabled."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Attached "
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Attachment is not one of the currently enabled source formats; skipped."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Auto · chooses the first compatible engine"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Auto · Imagick → GD"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Auto is recommended. Availability is detected from this server; System contains the complete diagnostics."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Auto: Imagick → GD"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Automatic conversion"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Automatic update check failed:"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Available"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "AVIF thumbnails"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "AVIF usually produces smaller files. WebP offers broad compatibility."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Backend"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Backend selection"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Basename only"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Before"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Bulk"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Bulk "
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "cannot read "
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "cannot write "
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Caught PHP "
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Check"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Check conversion settings or server support before processing images."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Check now"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Choose a JPEG or PNG image before uploading a preview sample."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Choose a JPEG or PNG sample below to generate a quality preview."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Choose any value from 10 to 100. Suggested starting point: AVIF 70, WebP 80."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Choose how images are optimized and preview the current quality."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Clear preview cache"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Collecting current storage statistics…"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Common conversion settings are available here without leaving Dashboard."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Compare a JPEG/PNG sample with the current AVIF/WebP quality setting. The sample is copied into Wiwercy's preview cache and is never converted as Media Library content."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Complete Managed Thumbnail Cleanup Dry Run before permanent cleanup."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Complete Managed Thumbnail Cleanup Dry Run before quarantine."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Complete Managed Thumbnail Cleanup Dry Run before repairing missing metadata."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Conversion"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Conversion engine"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Conversion failed for "
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Conversion failed; original kept"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Conversion history"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Conversion status"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "conversions"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Conversions completed"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Convert 1 test image"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "convert binary not found"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Convert enabled JPEG/JPG, PNG, HEIC/HEIF, BMP, TIFF/TIF attachments already in the Media Library. Existing image sizes are preserved 1:1; Wiwercy does not generate extra theme sizes."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Converted"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Converted "
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Converted:"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Converted: 0 · Skipped: 0 · Failed: 0"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Converting one test attachment…"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Converts enabled JPEG/PNG, HEIC/HEIF, BMP, TIFF/TIF images to AVIF or WebP. Supports Imagick and GD."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Converts supported WordPress source images to AVIF or WebP and supports safe Media Library conversion."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Could not convert managed file "
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Could not create a temporary file for the Wiwercy update."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Could not move converted file "
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Could not start test:"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Could not start:"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Could not update _wp_attached_file."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Could not update attachment MIME type:"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Could not update existing post/page image URLs."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Current image formats"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Current image formats make the optimization result visible at a glance."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Custom preview sample removed."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Custom preview upload"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Dashboard"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Date"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "DB-managed image files"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Detailed settings"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Details"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Diagnostics"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Donate"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Empty response from WordPress."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Enabled input coverage"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Engines"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Environment"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "ERROR:"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Everything is ready"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Exact quality"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Execution time"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Failed"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Failed:"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "family "
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Fast, safe image optimization for WordPress with a simple workflow."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "File"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Filter"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Flexible"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Flexible · crop"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "GD could not decode the source image"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "GD encoder returned false"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "GD extension is not loaded"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "GD loaded"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "GD only"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "If Wiwercy Web Image Converter is useful to you, a donation helps us maintain the plugin and continue developing our non-commercial projects."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Image conversion"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Image conversion failed for "
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "image files"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Image files"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Image was converted but could not be moved into place. Original kept."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "imageavif() is unavailable"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "ImageMagick convert path"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "ImageMagick convert path must be an absolute path to an executable file."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "imagewebp() is unavailable"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Imagick extension is not loaded"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Imagick loaded"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Imagick only"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "input formats"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Input formats"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Inputs"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Installed"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Insufficient permissions."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "JPEG/JPG or PNG. The uploaded sample is stored only in the Wiwercy preview cache, not added to Media Library."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "keep only if smaller"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Keep the original when the converted image family is not smaller"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Last checked"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Last checked:"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Latest available"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Leave empty for automatic detection."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Legacy"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Legacy duplicate candidates"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Managed family would not be smaller ("
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "managed file(s) converted 1:1; no new theme/plugin sizes generated."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Managed-thumbnail quarantine manifest is missing."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Media Library sample"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Missing-metadata repair manifest is unavailable."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "New attachment metadata could not be verified."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "New uploads can be optimized automatically. Existing enabled source images can be processed one attachment at a time, and Wiwercy keeps the original image family when the converted family is not smaller."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "No"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "No available backend in the current selection can write "
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "No bulk operation started."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "No command execution function is available"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "No conversions logged yet."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "No matching conversion records."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "No readable managed source-format files were found for this attachment."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "No scan data yet."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Not checked yet"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Not loaded"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Only one compatible conversion engine is needed for a file. HEIC/HEIF, TIFF normally rely on Imagick delegates; GD can cover JPEG, PNG and BMP when the required PHP functions are available."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Operation log"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Optimization"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Optimize existing images"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Optimize existing images and review the results in one place."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Optimize Media Library"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Optimize new uploads automatically"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "optimized ·"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Optimized images"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Original kept: "
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Original sample"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Other image formats ·"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "output"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Output"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Output format"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Outputs"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Paused"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Permanent cleanup confirmation is missing."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Plugin version and update status."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Preview conversion is not available with the current format/backend selection."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Preview image"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Preview sample uploaded. Wiwercy will use it on Dashboard and Settings."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Preview samples must use one of the supported source formats."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Public Wiwercy release metadata failed validation."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Public Wiwercy release metadata returned HTTP "
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "quality"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Quality"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Quality preview"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Quality preview cache cleared. It will be regenerated using the current settings."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Quick settings"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Readiness"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Reads enabled inputs"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Ready"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Ready."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Refresh failed"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Refresh storage"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Refreshing…"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Registered managed thumbnails"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Release notes are available on the Wiwercy public release page."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Remove sample"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Remove unnecessary metadata after auto-orienting"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Repaired an interrupted 0.2.0 migration and restored the existing JPEG before retry."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Replace sample"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Reset"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Result"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Review"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "REVIEW — no longer registered; do not remove until reference analysis"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Review settings"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Run Refresh storage for the first scan."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Safe Family Migration rolled back/kept the original source family after "
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Safety tools"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Sample"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Sample size increased by"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Sample size reduced by"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Save settings"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Save settings & refresh preview"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "saved"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Saved"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "saved "
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Scan failed:"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Scan Media Library"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Scanning…"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Selected format"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Server"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Settings"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Skip failed image and continue"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Skipped"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Skipped:"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Smaller media files mean less storage and lighter image payloads."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Source"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Space saved"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Status"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Status:"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Stop after current image"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Stop requested; finishing the current image…"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Stopped because of a server error:"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Stopped by administrator. You can start again; already converted attachments will no longer match the enabled source formats."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Storage"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Storage details"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Storage information updated."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Storage overview"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Strong path"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Suggested starting point: AVIF 70, WebP 80. Save to regenerate the preview."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "System"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "System needs attention"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Technical backend details for troubleshooting."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Test conversion complete. Review the result, Conversions history and disk usage before starting the full library."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "The downloaded Wiwercy plugin ZIP failed SHA-256 verification."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "The main attachment file was not included in the conversion family."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "The most recent quarantine manifest is missing."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "The requested update package does not match the current Wiwercy release metadata."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "The settings most users need are kept here."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "The Wiwercy update package URL is not an approved public release URL."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "These choices control both new uploads and Optimize Media Library. HEIC/HEIF, TIFF require an engine with a matching decoder; System shows live input support. AVIF and WebP are output-only."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "These source-format choices apply to both new uploads and Optimize Media Library. AVIF and WebP remain output-only formats."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "This is expected. Wiwercy deliberately keeps the original when the converted AVIF/WebP image family would not be smaller. Individual source formats are optional, and some older or unmanaged files may not have been processed yet."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Total saved"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Unavailable optional inputs"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Unknown"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Unknown result"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "unknown upload error"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Unreferenced image files"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Unregistered managed thumbnails"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Unsupported GD input type"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Unsupported managed source file "
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Up to date"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "updated "
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Updates"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Updates are checked automatically when System is opened. GitHub release metadata is cached for 30 minutes."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Upload"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Upload limit"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Upload sample"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "uploads storage"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Uploads storage"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Use a one-image test before a large first run if you want an additional manual check."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "View conversion history"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "View storage details"
+msgstr ""
+
+#: wiwercy-web-image-converter.php
+#: includes/class-wwic-i18n.php
+#, php-format
+msgid "We later adapted the same solution for our information site, %s, and decided to make it freely available to everyone as a WordPress plugin."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "We originally built this converter for our game, where we needed to keep artwork quality high while reducing image size and traffic."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Why can source files remain?"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "With “Keep the original” enabled, normal conversion would retain the original file for this sample."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Wiwercy could not create the preview cache directory."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Wiwercy could not move the preview sample into its private cache folder."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Wiwercy could not upload the preview sample:"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Wiwercy Images"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Wiwercy is a multidisciplinary, non-commercial team working on an online game and independent web projects."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Wiwercy release metadata does not contain a valid SHA-256 checksum."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Wiwercy update download failed with HTTP "
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "WordPress uploads directory is unavailable."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "WordPress uploads storage is not available for the preview cache."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "writeImage failed"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "WWIC temp files"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Yes"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "You are not allowed to check plugin updates."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "You are not allowed to clear the Wiwercy preview cache."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "You are not allowed to remove the Wiwercy preview image."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "You are not allowed to upload a Wiwercy preview image."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Search file name…"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Original sample image"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Converted quality preview"
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "Review current image storage."
+msgstr ""
+
+#: includes/class-wwic-i18n.php
+msgid "(invalid relative path)"
+msgstr ""
+
+
+
+
+#: includes/class-wwic-storage-audit.php
+msgid "JXL (not converted)"
+msgstr ""

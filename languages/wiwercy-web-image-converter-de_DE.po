@@ -1,0 +1,1320 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Wiwercy Web Image Converter 0.9.1\n"
+"Language: de_DE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: wiwercy-web-image-converter\n"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid " · family 1:1"
+msgstr " · Familie 1:1"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid " but could not delete the original file. Check filesystem permissions."
+msgstr " aber die Originaldatei konnte nicht gelöscht werden. Prüfe die Dateisystemberechtigungen."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid " conversion would not be smaller ("
+msgstr " die Konvertierung wäre nicht kleiner ("
+
+#: languages/wiwercy-web-image-converter.pot
+msgid " file"
+msgstr " Datei"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid " file is missing or unreadable."
+msgstr " Datei fehlt oder ist nicht lesbar."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid " files"
+msgstr " Dateien"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid " images. A limitation in one backend does not block another compatible backend."
+msgstr " Bilder. Eine Einschränkung in einem Backend blockiert kein anderes kompatibles Backend."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid " into place."
+msgstr " an die richtige Stelle."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid " managed file(s) 1:1 to "
+msgstr " verwaltete Datei(en) 1:1 nach "
+
+#: languages/wiwercy-web-image-converter.pot
+msgid " post/page reference(s)."
+msgstr " Beitrag-/Seitenreferenz(en)."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid " replaced source file(s) could not be deleted."
+msgstr " ersetzte Quelldatei(en) konnten nicht gelöscht werden."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid " via "
+msgstr " über "
+
+#: languages/wiwercy-web-image-converter.pot
+msgid " Warning: "
+msgstr " Warnung: "
+
+#: languages/wiwercy-web-image-converter.pot
+msgid " WordPress image-edit backup file(s) were protected and left untouched."
+msgstr " WordPress-Bildbearbeitungs-Sicherungsdatei(en) wurden geschützt und nicht verändert."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "; WordPress kept the original file."
+msgstr "; WordPress hat die Originaldatei beibehalten."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "· crop"
+msgstr "· Zuschnitt"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "· proportional"
+msgstr "· proportional"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "(empty)"
+msgstr "(leer)"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "(execution functions disabled)"
+msgstr "(Ausführungsfunktionen deaktiviert)"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "); original source family kept. No extra theme sizes were generated."
+msgstr "); ursprüngliche Quellfamilie beibehalten. Es wurden keine zusätzlichen Theme-Größen erzeugt."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "[Suppressed PHP output:"
+msgstr "[Unterdrückte PHP-Ausgabe:"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "● Active"
+msgstr "● Aktiv"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "● Check failed"
+msgstr "● Prüfung fehlgeschlagen"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "● Check server"
+msgstr "● Server prüfen"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "● No"
+msgstr "● Nein"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "● Paused"
+msgstr "● Pausiert"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "● Ready"
+msgstr "● Bereit"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "● Ready to optimize images"
+msgstr "● Bereit zur Bildoptimierung"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "● Setup needs attention"
+msgstr "● Einrichtung erfordert Aufmerksamkeit"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "● Up to date"
+msgstr "● Aktuell"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "● Update available"
+msgstr "● Update verfügbar"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "● Write"
+msgstr "● Schreiben"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "● Yes"
+msgstr "● Ja"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "♥ Support development"
+msgstr "♥ Entwicklung unterstützen"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "♥ Support this free plugin"
+msgstr "♥ Dieses kostenlose Plugin unterstützen"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "A quality preview is not available yet."
+msgstr "Eine Qualitätsvorschau ist noch nicht verfügbar."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "A simple readiness check for image conversion on this WordPress site."
+msgstr "Eine einfache Bereitschaftsprüfung für die Bildkonvertierung auf dieser WordPress-Website."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "A simple, read-only view of image storage. This page never deletes, moves or repairs files."
+msgstr "Eine einfache schreibgeschützte Ansicht des Bildspeichers. Diese Seite löscht, verschiebt oder repariert niemals Dateien."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "About Wiwercy"
+msgstr "Über Wiwercy"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Active"
+msgstr "Aktiv"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Advanced engine settings"
+msgstr "Erweiterte Engine-Einstellungen"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "After"
+msgstr "Nachher"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "All files in uploads"
+msgstr "Alle Dateien in uploads"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "All formats"
+msgstr "Alle Formate"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "All sources"
+msgstr "Alle Quellen"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "All statuses"
+msgstr "Alle Status"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "At least one selected conversion backend can create "
+msgstr "Mindestens ein ausgewähltes Konvertierungs-Backend kann "
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "At least one source type is required. JPEG was enabled."
+msgstr "Mindestens ein Quelltyp ist erforderlich. JPEG wurde aktiviert."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Attached "
+msgstr "Angehängte "
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Attachment is not one of the currently enabled source formats; skipped."
+msgstr "Der Anhang gehört nicht zu den derzeit aktivierten Quellformaten; übersprungen."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Auto · chooses the first compatible engine"
+msgstr "Auto · wählt die erste kompatible Engine"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Auto · Imagick → GD"
+msgstr "Auto · Imagick → GD"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Auto is recommended. Availability is detected from this server; System contains the complete diagnostics."
+msgstr "Auto wird empfohlen. Die Verfügbarkeit wird auf diesem Server erkannt; System enthält die vollständige Diagnose."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Auto: Imagick → GD"
+msgstr "Auto: Imagick → GD"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Automatic conversion"
+msgstr "Automatische Konvertierung"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Automatic update check failed:"
+msgstr "Automatische Update-Prüfung fehlgeschlagen:"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Available"
+msgstr "Verfügbar"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "AVIF thumbnails"
+msgstr "AVIF-Vorschaubilder"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "AVIF usually produces smaller files. WebP offers broad compatibility."
+msgstr "AVIF erzeugt in der Regel kleinere Dateien. WebP bietet breite Kompatibilität."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Backend"
+msgstr "Backend"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Backend selection"
+msgstr "Backend-Auswahl"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Basename only"
+msgstr "Nur Dateiname"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Before"
+msgstr "Vorher"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Bulk"
+msgstr "Stapel"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Bulk "
+msgstr "Stapel "
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "cannot read "
+msgstr "kann nicht lesen "
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "cannot write "
+msgstr "kann nicht schreiben "
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Caught PHP "
+msgstr "PHP abgefangen "
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Check"
+msgstr "Prüfen"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Check conversion settings or server support before processing images."
+msgstr "Prüfe vor der Verarbeitung von Bildern die Konvertierungseinstellungen oder die Serverunterstützung."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Check now"
+msgstr "Jetzt prüfen"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Choose a JPEG or PNG image before uploading a preview sample."
+msgstr "Wähle ein JPEG- oder PNG-Bild aus, bevor du ein Vorschaubeispiel hochlädst."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Choose a JPEG or PNG sample below to generate a quality preview."
+msgstr "Wähle unten ein JPEG- oder PNG-Beispiel aus, um eine Qualitätsvorschau zu erzeugen."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Choose any value from 10 to 100. Suggested starting point: AVIF 70, WebP 80."
+msgstr "Wähle einen beliebigen Wert zwischen 10 und 100. Empfohlener Startwert: AVIF 70, WebP 80."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Choose how images are optimized and preview the current quality."
+msgstr "Wähle, wie Bilder optimiert werden, und zeige die aktuelle Qualität in der Vorschau an."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Clear preview cache"
+msgstr "Vorschau-Cache leeren"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Collecting current storage statistics…"
+msgstr "Aktuelle Speicherstatistik wird erfasst…"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Common conversion settings are available here without leaving Dashboard."
+msgstr "Häufig verwendete Konvertierungseinstellungen sind hier verfügbar, ohne das Dashboard zu verlassen."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Compare a JPEG/PNG sample with the current AVIF/WebP quality setting. The sample is copied into Wiwercy's preview cache and is never converted as Media Library content."
+msgstr "Vergleiche ein JPEG/PNG-Beispiel mit der aktuellen AVIF/WebP-Qualitätseinstellung. Das Beispiel wird in den Wiwercy-Vorschau-Cache kopiert und niemals als Inhalt der Mediathek konvertiert."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Complete Managed Thumbnail Cleanup Dry Run before permanent cleanup."
+msgstr "Führe vor der endgültigen Bereinigung einen Testlauf der Bereinigung verwalteter Vorschaubilder durch."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Complete Managed Thumbnail Cleanup Dry Run before quarantine."
+msgstr "Führe vor der Quarantäne einen Testlauf der Bereinigung verwalteter Vorschaubilder durch."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Complete Managed Thumbnail Cleanup Dry Run before repairing missing metadata."
+msgstr "Führe vor der Reparatur fehlender Metadaten einen Testlauf der Bereinigung verwalteter Vorschaubilder durch."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Conversion"
+msgstr "Konvertierung"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Conversion engine"
+msgstr "Konvertierungs-Engine"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Conversion failed for "
+msgstr "Konvertierung fehlgeschlagen für "
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Conversion failed; original kept"
+msgstr "Konvertierung fehlgeschlagen; Original beibehalten"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Conversion history"
+msgstr "Konvertierungsverlauf"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Conversion status"
+msgstr "Konvertierungsstatus"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "conversions"
+msgstr "Konvertierungen"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Conversions completed"
+msgstr "Abgeschlossene Konvertierungen"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Convert 1 test image"
+msgstr "1 Testbild konvertieren"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "convert binary not found"
+msgstr "convert-Binärdatei nicht gefunden"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Convert enabled JPEG/JPG, PNG, HEIC/HEIF, BMP, TIFF/TIF attachments already in the Media Library. Existing image sizes are preserved 1:1; Wiwercy does not generate extra theme sizes."
+msgstr "Konvertiert aktivierte JPEG/JPG-, PNG-, HEIC/HEIF-, BMP-, TIFF/TIF-Anhänge, die sich bereits in der Mediathek befinden. Vorhandene Bildgrößen bleiben 1:1 erhalten; Wiwercy erzeugt keine zusätzlichen Theme-Größen."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Converted"
+msgstr "Konvertiert"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Converted "
+msgstr "Konvertiert "
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Converted:"
+msgstr "Konvertiert:"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Converted: 0 · Skipped: 0 · Failed: 0"
+msgstr "Konvertiert: 0 · Übersprungen: 0 · Fehlgeschlagen: 0"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Converting one test attachment…"
+msgstr "Ein Testanhang wird konvertiert…"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Converts enabled JPEG/PNG, HEIC/HEIF, BMP, TIFF/TIF images to AVIF or WebP. Supports Imagick and GD."
+msgstr "Konvertiert aktivierte JPEG/PNG-, HEIC/HEIF-, BMP-, TIFF/TIF-Bilder in AVIF oder WebP. Unterstützt Imagick und GD als Fallbacks."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Converts supported WordPress source images to AVIF or WebP and supports safe Media Library conversion."
+msgstr "Konvertiert unterstützte WordPress-Quellbilder in AVIF oder WebP und unterstützt die sichere Konvertierung der Mediathek."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Could not convert managed file "
+msgstr "Verwaltete Datei konnte nicht konvertiert werden "
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Could not create a temporary file for the Wiwercy update."
+msgstr "Eine temporäre Datei für das Wiwercy-Update konnte nicht erstellt werden."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Could not move converted file "
+msgstr "Konvertierte Datei konnte nicht verschoben werden "
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Could not start test:"
+msgstr "Test konnte nicht gestartet werden:"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Could not start:"
+msgstr "Konnte nicht gestartet werden:"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Could not update _wp_attached_file."
+msgstr "_wp_attached_file konnte nicht aktualisiert werden."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Could not update attachment MIME type:"
+msgstr "MIME-Typ des Anhangs konnte nicht aktualisiert werden:"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Could not update existing post/page image URLs."
+msgstr "Vorhandene Bild-URLs in Beiträgen/Seiten konnten nicht aktualisiert werden."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Current image formats"
+msgstr "Aktuelle Bildformate"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Current image formats make the optimization result visible at a glance."
+msgstr "Die aktuellen Bildformate machen das Optimierungsergebnis auf einen Blick sichtbar."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Custom preview sample removed."
+msgstr "Benutzerdefiniertes Vorschaubeispiel entfernt."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Custom preview upload"
+msgstr "Benutzerdefinierter Vorschau-Upload"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Dashboard"
+msgstr "Dashboard"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Date"
+msgstr "Datum"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "DB-managed image files"
+msgstr "Von der Datenbank verwaltete Bilddateien"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Detailed settings"
+msgstr "Detaillierte Einstellungen"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Details"
+msgstr "Details"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Diagnostics"
+msgstr "Diagnose"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Donate"
+msgstr "Spenden"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Empty response from WordPress."
+msgstr "Leere Antwort von WordPress."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Enabled input coverage"
+msgstr "Abdeckung aktivierter Eingabeformate"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Engines"
+msgstr "Engines"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Environment"
+msgstr "Umgebung"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "ERROR:"
+msgstr "FEHLER:"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Everything is ready"
+msgstr "Alles ist bereit"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Exact quality"
+msgstr "Exakte Qualität"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Execution time"
+msgstr "Ausführungszeit"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Failed"
+msgstr "Fehlgeschlagen"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Failed:"
+msgstr "Fehlgeschlagen:"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "family "
+msgstr "Familie "
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Fast, safe image optimization for WordPress with a simple workflow."
+msgstr "Schnelle, sichere Bildoptimierung für WordPress mit einem einfachen Workflow."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "File"
+msgstr "Datei"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Filter"
+msgstr "Filtern"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Flexible"
+msgstr "Flexibel"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Flexible · crop"
+msgstr "Flexibel · Zuschnitt"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "GD could not decode the source image"
+msgstr "GD konnte das Quellbild nicht dekodieren"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "GD encoder returned false"
+msgstr "GD-Encoder gab false zurück"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "GD extension is not loaded"
+msgstr "GD-Erweiterung ist nicht geladen"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "GD loaded"
+msgstr "GD geladen"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "GD only"
+msgstr "Nur GD"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "If Wiwercy Web Image Converter is useful to you, a donation helps us maintain the plugin and continue developing our non-commercial projects."
+msgstr "Wenn dir Wiwercy Web Image Converter nützlich ist, hilft uns eine Spende dabei, das Plugin zu pflegen und unsere nichtkommerziellen Projekte weiterzuentwickeln."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Image conversion"
+msgstr "Bildkonvertierung"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Image conversion failed for "
+msgstr "Bildkonvertierung fehlgeschlagen für "
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "image files"
+msgstr "Bilddateien"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Image files"
+msgstr "Bilddateien"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Image was converted but could not be moved into place. Original kept."
+msgstr "Das Bild wurde konvertiert, konnte aber nicht an die richtige Stelle verschoben werden. Original beibehalten."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "imageavif() is unavailable"
+msgstr "imageavif() ist nicht verfügbar"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "ImageMagick convert path"
+msgstr "Pfad zu ImageMagick convert"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "ImageMagick convert path must be an absolute path to an executable file."
+msgstr "Der Pfad zu ImageMagick convert muss ein absoluter Pfad zu einer ausführbaren Datei sein."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "imagewebp() is unavailable"
+msgstr "imagewebp() ist nicht verfügbar"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Imagick extension is not loaded"
+msgstr "Imagick-Erweiterung ist nicht geladen"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Imagick loaded"
+msgstr "Imagick geladen"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Imagick only"
+msgstr "Nur Imagick"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "input formats"
+msgstr "Eingabeformate"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Input formats"
+msgstr "Eingabeformate"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Inputs"
+msgstr "Eingaben"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Installed"
+msgstr "Installiert"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Insufficient permissions."
+msgstr "Unzureichende Berechtigungen."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "JPEG/JPG or PNG. The uploaded sample is stored only in the Wiwercy preview cache, not added to Media Library."
+msgstr "JPEG/JPG oder PNG. Das hochgeladene Beispiel wird nur im Wiwercy-Vorschau-Cache gespeichert und nicht zur Mediathek hinzugefügt."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "keep only if smaller"
+msgstr "nur beibehalten, wenn kleiner"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Keep the original when the converted image family is not smaller"
+msgstr "Original beibehalten, wenn die konvertierte Bildfamilie nicht kleiner ist"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Last checked"
+msgstr "Zuletzt geprüft"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Last checked:"
+msgstr "Zuletzt geprüft:"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Latest available"
+msgstr "Neueste verfügbare Version"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Leave empty for automatic detection."
+msgstr "Für automatische Erkennung leer lassen."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Legacy"
+msgstr "Altbestand"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Legacy duplicate candidates"
+msgstr "Kandidaten für veraltete Duplikate"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Managed family would not be smaller ("
+msgstr "Verwaltete Familie wäre nicht kleiner ("
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "managed file(s) converted 1:1; no new theme/plugin sizes generated."
+msgstr "verwaltete Datei(en) 1:1 konvertiert; keine neuen Theme-/Plugin-Größen erzeugt."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Managed-thumbnail quarantine manifest is missing."
+msgstr "Quarantäne-Manifest für verwaltete Vorschaubilder fehlt."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Media Library sample"
+msgstr "Mediathek-Beispiel"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Missing-metadata repair manifest is unavailable."
+msgstr "Manifest zur Reparatur fehlender Metadaten ist nicht verfügbar."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "New attachment metadata could not be verified."
+msgstr "Neue Anhangsmetadaten konnten nicht überprüft werden."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "New uploads can be optimized automatically. Existing enabled source images can be processed one attachment at a time, and Wiwercy keeps the original image family when the converted family is not smaller."
+msgstr "Neue Uploads können automatisch optimiert werden. Vorhandene Bilder aktivierter Quellformate können einzeln verarbeitet werden, und Wiwercy behält die ursprüngliche Bildfamilie bei, wenn die konvertierte Familie nicht kleiner ist."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "No"
+msgstr "Nein"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "No available backend in the current selection can write "
+msgstr "Kein verfügbares Backend in der aktuellen Auswahl kann schreiben "
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "No bulk operation started."
+msgstr "Es wurde noch keine Stapeloperation gestartet."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "No command execution function is available"
+msgstr "Keine Funktion zur Befehlsausführung verfügbar"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "No conversions logged yet."
+msgstr "Es wurden noch keine Konvertierungen protokolliert."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "No matching conversion records."
+msgstr "Keine passenden Konvertierungseinträge."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "No readable managed source-format files were found for this attachment."
+msgstr "Für diesen Anhang wurden keine lesbaren verwalteten Quelldateien gefunden."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "No scan data yet."
+msgstr "Noch keine Scan-Daten vorhanden."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Not checked yet"
+msgstr "Noch nicht geprüft"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Not loaded"
+msgstr "Nicht geladen"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Only one compatible conversion engine is needed for a file. HEIC/HEIF, TIFF normally rely on Imagick delegates; GD can cover JPEG, PNG and BMP when the required PHP functions are available."
+msgstr "Pro Datei wird nur eine kompatible Konvertierungs-Engine benötigt. HEIC/HEIF, TIFF verwenden normalerweise Imagick-Delegates; GD kann JPEG, PNG und BMP verarbeiten, wenn die erforderlichen PHP-Funktionen verfügbar sind."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Operation log"
+msgstr "Vorgangsprotokoll"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Optimization"
+msgstr "Optimierung"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Optimize existing images"
+msgstr "Vorhandene Bilder optimieren"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Optimize existing images and review the results in one place."
+msgstr "Optimiere vorhandene Bilder und prüfe die Ergebnisse an einem Ort."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Optimize Media Library"
+msgstr "Mediathek optimieren"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Optimize new uploads automatically"
+msgstr "Neue Uploads automatisch optimieren"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "optimized ·"
+msgstr "optimiert ·"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Optimized images"
+msgstr "Optimierte Bilder"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Original kept: "
+msgstr "Original beibehalten: "
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Original sample"
+msgstr "Originalbeispiel"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Other image formats ·"
+msgstr "Andere Bildformate ·"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "output"
+msgstr "Ausgabe"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Output"
+msgstr "Ausgabe"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Output format"
+msgstr "Ausgabeformat"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Outputs"
+msgstr "Ausgaben"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Paused"
+msgstr "Pausiert"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Permanent cleanup confirmation is missing."
+msgstr "Bestätigung für die endgültige Bereinigung fehlt."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Plugin version and update status."
+msgstr "Plugin-Version und Update-Status."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Preview conversion is not available with the current format/backend selection."
+msgstr "Die Vorschaukonvertierung ist mit der aktuellen Format-/Backend-Auswahl nicht verfügbar."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Preview image"
+msgstr "Vorschaubild"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Preview sample uploaded. Wiwercy will use it on Dashboard and Settings."
+msgstr "Vorschaubeispiel hochgeladen. Wiwercy verwendet es im Dashboard und in den Einstellungen."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Preview samples must use one of the supported source formats."
+msgstr "Vorschaubeispiele müssen eines der unterstützten Quellformate verwenden."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Public Wiwercy release metadata failed validation."
+msgstr "Validierung der öffentlichen Wiwercy-Release-Metadaten fehlgeschlagen."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Public Wiwercy release metadata returned HTTP "
+msgstr "Öffentliche Wiwercy-Release-Metadaten lieferten HTTP "
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "quality"
+msgstr "Qualität"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Quality"
+msgstr "Qualität"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Quality preview"
+msgstr "Qualitätsvorschau"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Quality preview cache cleared. It will be regenerated using the current settings."
+msgstr "Qualitätsvorschau-Cache geleert. Er wird mit den aktuellen Einstellungen neu erzeugt."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Quick settings"
+msgstr "Schnelleinstellungen"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Readiness"
+msgstr "Bereitschaft"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Reads enabled inputs"
+msgstr "Liest aktivierte Eingaben"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Ready"
+msgstr "Bereit"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Ready."
+msgstr "Bereit."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Refresh failed"
+msgstr "Aktualisierung fehlgeschlagen"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Refresh storage"
+msgstr "Speicher aktualisieren"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Refreshing…"
+msgstr "Wird aktualisiert…"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Registered managed thumbnails"
+msgstr "Registrierte verwaltete Vorschaubilder"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Release notes are available on the Wiwercy public release page."
+msgstr "Versionshinweise sind auf der öffentlichen Wiwercy-Release-Seite verfügbar."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Remove sample"
+msgstr "Beispiel entfernen"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Remove unnecessary metadata after auto-orienting"
+msgstr "Nicht benötigte Metadaten nach automatischer Ausrichtung entfernen"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Repaired an interrupted 0.2.0 migration and restored the existing JPEG before retry."
+msgstr "Eine unterbrochene Migration 0.2.0 wurde repariert und das vorhandene JPEG vor dem erneuten Versuch wiederhergestellt."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Replace sample"
+msgstr "Beispiel ersetzen"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Reset"
+msgstr "Zurücksetzen"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Result"
+msgstr "Ergebnis"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Review"
+msgstr "Prüfen"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "REVIEW — no longer registered; do not remove until reference analysis"
+msgstr "PRÜFEN — nicht mehr registriert; bis zur Referenzanalyse nicht entfernen"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Review settings"
+msgstr "Einstellungen prüfen"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Run Refresh storage for the first scan."
+msgstr "Führe für den ersten Scan „Speicher aktualisieren“ aus."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Safe Family Migration rolled back/kept the original source family after "
+msgstr "Safe Family Migration hat nach "
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Safety tools"
+msgstr "Sicherheitswerkzeuge"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Sample"
+msgstr "Beispiel"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Sample size increased by"
+msgstr "Beispielgröße erhöht um"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Sample size reduced by"
+msgstr "Beispielgröße reduziert um"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Save settings"
+msgstr "Einstellungen speichern"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Save settings & refresh preview"
+msgstr "Einstellungen speichern & Vorschau aktualisieren"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "saved"
+msgstr "eingespart"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Saved"
+msgstr "Eingespart"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "saved "
+msgstr "eingespart "
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Scan failed:"
+msgstr "Scan fehlgeschlagen:"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Scan Media Library"
+msgstr "Mediathek scannen"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Scanning…"
+msgstr "Scan läuft…"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Selected format"
+msgstr "Ausgewähltes Format"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Server"
+msgstr "Server"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Settings"
+msgstr "Einstellungen"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Skip failed image and continue"
+msgstr "Fehlgeschlagenes Bild überspringen und fortfahren"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Skipped"
+msgstr "Übersprungen"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Skipped:"
+msgstr "Übersprungen:"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Smaller media files mean less storage and lighter image payloads."
+msgstr "Kleinere Mediendateien bedeuten weniger Speicherbedarf und geringere Bilddatenübertragung."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Source"
+msgstr "Quelle"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Space saved"
+msgstr "Eingesparter Speicher"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Status"
+msgstr "Status"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Status:"
+msgstr "Status:"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Stop after current image"
+msgstr "Nach aktuellem Bild anhalten"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Stop requested; finishing the current image…"
+msgstr "Stopp angefordert; aktuelles Bild wird abgeschlossen…"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Stopped because of a server error:"
+msgstr "Aufgrund eines Serverfehlers angehalten:"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Stopped by administrator. You can start again; already converted attachments will no longer match the enabled source formats."
+msgstr "Vom Administrator angehalten. Du kannst erneut starten; bereits konvertierte Anhänge entsprechen nicht mehr den aktivierten Quellformaten."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Storage"
+msgstr "Speicher"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Storage details"
+msgstr "Speicherdetails"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Storage information updated."
+msgstr "Speicherinformationen aktualisiert."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Storage overview"
+msgstr "Speicherübersicht"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Strong path"
+msgstr "Exakter Pfad"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Suggested starting point: AVIF 70, WebP 80. Save to regenerate the preview."
+msgstr "Empfohlener Startwert: AVIF 70, WebP 80. Speichere, um die Vorschau neu zu erzeugen."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "System"
+msgstr "System"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "System needs attention"
+msgstr "System erfordert Aufmerksamkeit"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Technical backend details for troubleshooting."
+msgstr "Technische Backend-Details zur Fehlerbehebung."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Test conversion complete. Review the result, Conversions history and disk usage before starting the full library."
+msgstr "Testkonvertierung abgeschlossen. Prüfe Ergebnis, Konvertierungsverlauf und Festplattennutzung, bevor du die gesamte Mediathek startest."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "The downloaded Wiwercy plugin ZIP failed SHA-256 verification."
+msgstr "Das heruntergeladene Wiwercy-Plugin-ZIP hat die SHA-256-Prüfung nicht bestanden."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "The main attachment file was not included in the conversion family."
+msgstr "Die Hauptdatei des Anhangs war nicht in der Konvertierungsfamilie enthalten."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "The most recent quarantine manifest is missing."
+msgstr "Das neueste Quarantäne-Manifest fehlt."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "The requested update package does not match the current Wiwercy release metadata."
+msgstr "Das angeforderte Update-Paket stimmt nicht mit den Metadaten des aktuellen Wiwercy-Releases überein."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "The settings most users need are kept here."
+msgstr "Die für die meisten Benutzer wichtigen Einstellungen befinden sich hier."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "The Wiwercy update package URL is not an approved public release URL."
+msgstr "Die URL des Wiwercy-Update-Pakets ist keine zugelassene öffentliche Release-URL."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "These choices control both new uploads and Optimize Media Library. HEIC/HEIF, TIFF require an engine with a matching decoder; System shows live input support. AVIF and WebP are output-only."
+msgstr "Diese Optionen steuern sowohl neue Uploads als auch „Mediathek optimieren“. HEIC/HEIF, TIFF benötigen eine Engine mit passendem Decoder; System zeigt die aktuelle Eingabeunterstützung. AVIF und WebP sind reine Ausgabeformate."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "These source-format choices apply to both new uploads and Optimize Media Library. AVIF and WebP remain output-only formats."
+msgstr "Diese Auswahl der Quellformate gilt sowohl für neue Uploads als auch für „Mediathek optimieren“. AVIF und WebP bleiben reine Ausgabeformate."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "This is expected. Wiwercy deliberately keeps the original when the converted AVIF/WebP image family would not be smaller. Individual source formats are optional, and some older or unmanaged files may not have been processed yet."
+msgstr "Das ist erwartetes Verhalten. Wiwercy behält absichtlich das Original bei, wenn die konvertierte AVIF/WebP-Bildfamilie nicht kleiner wäre. Einzelne Quellformate sind optional, und einige ältere oder nicht verwaltete Dateien wurden möglicherweise noch nicht verarbeitet."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Total saved"
+msgstr "Insgesamt eingespart"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Unavailable optional inputs"
+msgstr "Nicht verfügbare optionale Eingaben"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Unknown"
+msgstr "Unbekannt"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Unknown result"
+msgstr "Unbekanntes Ergebnis"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "unknown upload error"
+msgstr "unbekannter Upload-Fehler"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Unreferenced image files"
+msgstr "Nicht referenzierte Bilddateien"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Unregistered managed thumbnails"
+msgstr "Nicht registrierte verwaltete Vorschaubilder"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Unsupported GD input type"
+msgstr "Nicht unterstützter GD-Eingabetyp"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Unsupported managed source file "
+msgstr "Nicht unterstützte verwaltete Quelldatei "
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Up to date"
+msgstr "Aktuell"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "updated "
+msgstr "aktualisiert "
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Updates"
+msgstr "Updates"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Updates are checked automatically when System is opened. GitHub release metadata is cached for 30 minutes."
+msgstr "Updates werden automatisch geprüft, wenn System geöffnet wird. GitHub-Release-Metadaten werden 30 Minuten zwischengespeichert."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Upload"
+msgstr "Upload"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Upload limit"
+msgstr "Upload-Limit"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Upload sample"
+msgstr "Beispiel hochladen"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "uploads storage"
+msgstr "uploads-Speicher"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Uploads storage"
+msgstr "Uploads-Speicher"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Use a one-image test before a large first run if you want an additional manual check."
+msgstr "Nutze vor einem großen ersten Durchlauf einen Test mit einem Bild, wenn du eine zusätzliche manuelle Prüfung möchtest."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "View conversion history"
+msgstr "Konvertierungsverlauf anzeigen"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "View storage details"
+msgstr "Speicherdetails anzeigen"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "We later adapted the same solution for our information site, %s, and decided to make it freely available to everyone as a WordPress plugin."
+msgstr "Später passten wir dieselbe Lösung für unsere Informationswebsite %s an und beschlossen, sie allen kostenlos als WordPress-Plugin zur Verfügung zu stellen."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "We originally built this converter for our game, where we needed to keep artwork quality high while reducing image size and traffic."
+msgstr "Ursprünglich entwickelten wir diesen Konverter für unser Spiel, bei dem wir die hohe Qualität der Grafiken beibehalten und gleichzeitig Bildgröße und Datenverkehr reduzieren mussten."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Why can source files remain?"
+msgstr "Warum können Quelldateien erhalten bleiben?"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "With “Keep the original” enabled, normal conversion would retain the original file for this sample."
+msgstr "Wenn „Original beibehalten“ aktiviert ist, würde die normale Konvertierung für dieses Beispiel die Originaldatei behalten."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Wiwercy could not create the preview cache directory."
+msgstr "Wiwercy konnte das Verzeichnis für den Vorschau-Cache nicht erstellen."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Wiwercy could not move the preview sample into its private cache folder."
+msgstr "Wiwercy konnte das Vorschaubeispiel nicht in den privaten Cache-Ordner verschieben."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Wiwercy could not upload the preview sample:"
+msgstr "Wiwercy konnte das Vorschaubeispiel nicht hochladen:"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Wiwercy Images"
+msgstr "Wiwercy-Bilder"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Wiwercy is a multidisciplinary, non-commercial team working on an online game and independent web projects."
+msgstr "Wiwercy ist ein multidisziplinäres, nichtkommerzielles Team, das an einem Online-Spiel und unabhängigen Webprojekten arbeitet."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Wiwercy release metadata does not contain a valid SHA-256 checksum."
+msgstr "Die Wiwercy-Release-Metadaten enthalten keine gültige SHA-256-Prüfsumme."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Wiwercy update download failed with HTTP "
+msgstr "Der Download des Wiwercy-Updates schlug mit HTTP fehl "
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "WordPress uploads directory is unavailable."
+msgstr "Das WordPress-uploads-Verzeichnis ist nicht verfügbar."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "WordPress uploads storage is not available for the preview cache."
+msgstr "Der WordPress-uploads-Speicher ist für den Vorschau-Cache nicht verfügbar."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "writeImage failed"
+msgstr "writeImage fehlgeschlagen"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "WWIC temp files"
+msgstr "WWIC-Temporärdateien"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Yes"
+msgstr "Ja"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "You are not allowed to check plugin updates."
+msgstr "Du bist nicht berechtigt, Plugin-Updates zu prüfen."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "You are not allowed to clear the Wiwercy preview cache."
+msgstr "Du bist nicht berechtigt, den Wiwercy-Vorschau-Cache zu leeren."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "You are not allowed to remove the Wiwercy preview image."
+msgstr "Du bist nicht berechtigt, das Wiwercy-Vorschaubild zu entfernen."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "You are not allowed to upload a Wiwercy preview image."
+msgstr "Du bist nicht berechtigt, ein Wiwercy-Vorschaubild hochzuladen."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Search file name…"
+msgstr "Dateinamen suchen…"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Original sample image"
+msgstr "Originales Beispielbild"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Converted quality preview"
+msgstr "Konvertierte Qualitätsvorschau"
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "Review current image storage."
+msgstr "Aktuellen Bildspeicher prüfen."
+
+#: languages/wiwercy-web-image-converter.pot
+msgid "(invalid relative path)"
+msgstr "(ungültiger relativer Pfad)"
+
+
+
+
+#: includes/class-wwic-storage-audit.php
+msgid "JXL (not converted)"
+msgstr "JXL (nicht konvertiert)"

@@ -5,7 +5,7 @@ Tags: avif, webp, image optimization, media library, performance
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 8.0
-Stable tag: 0.9.2
+Stable tag: 0.9.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -116,6 +116,11 @@ Yes. From the WordPress installation directory, run `wp wiwercy convert --dry-ru
 7. Backend diagnostics showing available input decoders and AVIF/WebP writers for Imagick and GD.
 
 == Changelog ==
+
+= 0.9.3 =
+* Bundled 14 interface translations for localized WordPress administration.
+* Added local translation catalog loading for the plugin.
+* Improved multilingual availability without requiring WordPress.org language-pack approval.
 
 = 0.9.2 =
 * Added `wp wiwercy convert` for controlled Media Library batch processing over SSH.

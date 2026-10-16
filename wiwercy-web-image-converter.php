@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Wiwercy Web Image Converter
  * Description: Converts WordPress images to AVIF or WebP with safe Media Library migration and local conversion backends.
- * Version: 0.9.2
+ * Version: 0.9.3
  * Author: Wiwercy
  * License: GPL v2 or later
  * License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -28,10 +28,14 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 if ( ! defined( 'WWIC_VERSION' ) ) {
-    define( 'WWIC_VERSION', '0.9.2' );
+    define( 'WWIC_VERSION', '0.9.3' );
 }
 
 require_once __DIR__ . '/includes/class-wwic-i18n.php';
+// Load bundled translations even while WordPress.org locale reviews are pending.
+add_action( 'init', static function (): void {
+    load_plugin_textdomain( 'wiwercy-web-image-converter', false, dirname( plugin_basename( __FILE__ ) ) . '/languages' );
+}, 1 );
 require_once __DIR__ . '/includes/class-wwic-conversion-log.php';
 require_once __DIR__ . '/includes/class-wwic-storage-audit.php';
 
