@@ -5,7 +5,7 @@ Tags: avif, webp, image optimization, media library, performance
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 8.0
-Stable tag: 0.9.1
+Stable tag: 0.9.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -29,6 +29,7 @@ The plugin is designed for both new uploads and existing Media Library attachmen
 * Safe Media Library conversion that preserves the current WordPress image family 1:1.
 * Existing matching image URLs in posts and pages are updated after successful attachment migration.
 * Conversion history, storage overview and quality preview.
+* SSH batch processing through WP-CLI using the same Imagick/GD conversion pipeline.
 * No paid tier and no feature locking.
 * Translation-ready admin interface. WordPress.org delivers community translations through translate.wordpress.org.
 
@@ -52,6 +53,7 @@ Plugin updates for the WordPress.org distribution are handled by the standard Wo
 4. Open Wiwercy Images > Settings and choose the input formats, output format and quality.
 5. Upload a test image through Media > Add New.
 6. To optimize existing images, open Wiwercy Images > Conversion and start with one test attachment before processing the full Media Library.
+7. To process images over SSH, run `wp wiwercy convert --dry-run` from the WordPress directory, then run `wp wiwercy convert --limit=100` and confirm the prompt. Add `--yes` for a non-interactive run.
 
 == Frequently Asked Questions ==
 
@@ -99,6 +101,10 @@ Plugin settings, conversion logs, internal plugin tables and the Wiwercy quality
 
 The WordPress.org edition uses the standard WordPress.org plugin update system.
 
+= Can I run bulk conversion over SSH? =
+
+Yes. From the WordPress installation directory, run `wp wiwercy convert --dry-run` to inspect the next batch. Then run `wp wiwercy convert --limit=100` and confirm the prompt, or add `--yes` for a non-interactive run. The command uses the input formats, output format, quality and Imagick/GD backend selected in Wiwercy Images > Settings. It processes up to 100 attachments per run by default; use `--after-id=ATTACHMENT_ID --limit=100 --yes` to continue with later attachment IDs. You can also pass specific attachment IDs, for example `wp wiwercy convert 123 456`. Run WP-CLI as the operating-system user that owns the WordPress files/uploads, not as root, so converted files do not become root-owned.
+
 == Screenshots ==
 
 1. Dashboard with conversion status, optimized-image totals, saved space and server readiness.
@@ -110,6 +116,11 @@ The WordPress.org edition uses the standard WordPress.org plugin update system.
 7. Backend diagnostics showing available input decoders and AVIF/WebP writers for Imagick and GD.
 
 == Changelog ==
+
+= 0.9.2 =
+* Added `wp wiwercy convert` for controlled Media Library batch processing over SSH.
+* Added dry-run inspection, explicit attachment IDs, batch limits, continuation by attachment ID and confirmation before conversion.
+* Reused the existing Safe Family Migration flow with PHP Imagick/GD; no external image process is launched.
 
 = 0.9.1 =
 * Removed JPEG XL conversion input selection and plugin-added JXL upload MIME handling.

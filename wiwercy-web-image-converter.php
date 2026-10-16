@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Wiwercy Web Image Converter
  * Description: Converts WordPress images to AVIF or WebP with safe Media Library migration and local conversion backends.
- * Version: 0.9.1
+ * Version: 0.9.2
  * Author: Wiwercy
  * License: GPL v2 or later
  * License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -28,7 +28,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 if ( ! defined( 'WWIC_VERSION' ) ) {
-    define( 'WWIC_VERSION', '0.9.1' );
+    define( 'WWIC_VERSION', '0.9.2' );
 }
 
 require_once __DIR__ . '/includes/class-wwic-i18n.php';
@@ -86,6 +86,12 @@ final class Wiwercy_Web_Image_Converter {
         add_action( 'admin_post_wwic_clear_quality_preview', [ self::class, 'admin_clear_quality_preview' ] );
         add_action( 'admin_post_wwic_upload_quality_preview', [ self::class, 'admin_upload_quality_preview' ] );
         add_action( 'admin_post_wwic_remove_quality_preview_source', [ self::class, 'admin_remove_quality_preview_source' ] );
+
+        // WP-CLI is optional. The command reuses the same PHP Imagick/GD migration
+        // pipeline as Bulk Conversion and never shells out to an image executable.
+        if ( defined( 'WP_CLI' ) && WP_CLI && class_exists( 'WP_CLI' ) ) {
+            \WP_CLI::add_command( 'wiwercy convert', [ self::class, 'cli_bulk_convert' ] );
+        }
     }
 
     public static function defaults(): array {
@@ -1732,6 +1738,233 @@ final class Wiwercy_Web_Image_Converter {
             'source_formats' => self::enabled_source_label( $s ),
             'repaired'  => (int) $repair['repaired'],
             'repair_messages' => $repair['messages'],
+        ] );
+    }
+
+    /**
+     * Converts enabled Media Library source images from WP-CLI.
+     *
+     * ## OPTIONS
+     *
+     * [<attachment-ids>...]
+     * : Optional attachment IDs to attempt. Without IDs, scans enabled source formats.
+     *
+     * [--limit=<limit>]
+     * : Maximum number of scanned attachments. Between 1 and 1000. Default: 100.
+     *
+     * [--after-id=<id>]
+     * : When scanning the library, only include attachment IDs greater than this value.
+     *
+     * [--dry-run]
+     * : List candidate attachments without conversion. Codec support is checked during conversion.
+     *
+     * [--yes]
+     * : Run without an interactive confirmation prompt.
+     *
+     * ## EXAMPLES
+     *
+     *     wp wiwercy convert --dry-run
+     *     wp wiwercy convert --limit=100 --yes
+     *     wp wiwercy convert --after-id=5000 --limit=100 --yes
+     *     wp wiwercy convert 123 456 --yes
+     *
+     * The output format and quality are read from Wiwercy Images settings.
+     *
+     * @param array<string>          $args       Positional attachment IDs.
+     * @param array<string, mixed>    $assoc_args Command options.
+     */
+    public static function cli_bulk_convert( array $args, array $assoc_args ): void {
+        if ( ! defined( 'WP_CLI' ) || ! WP_CLI || ! class_exists( 'WP_CLI' ) ) {
+            return;
+        }
+
+        $limit = isset( $assoc_args['limit'] ) && is_scalar( $assoc_args['limit'] )
+            ? absint( $assoc_args['limit'] )
+            : 100;
+        if ( $limit < 1 || $limit > 1000 ) {
+            \WP_CLI::error( 'The --limit value must be between 1 and 1000.' );
+        }
+
+        $after_id = isset( $assoc_args['after-id'] ) && is_scalar( $assoc_args['after-id'] )
+            ? absint( $assoc_args['after-id'] )
+            : 0;
+        if ( $after_id > 0 && ! empty( $args ) ) {
+            \WP_CLI::error( 'Use positional attachment IDs or --after-id, not both.' );
+        }
+
+        $s = self::settings();
+        $target_ext = 'webp' === $s['target'] ? 'WebP' : 'AVIF';
+        $selected_ids = [];
+        foreach ( $args as $arg ) {
+            if ( ! is_scalar( $arg ) || ! preg_match( '/^[1-9][0-9]*$/', (string) $arg ) ) {
+                \WP_CLI::error( 'Attachment IDs must be positive integers.' );
+            }
+            $selected_ids[] = absint( $arg );
+        }
+        $selected_ids = array_values( array_unique( array_filter( $selected_ids ) ) );
+
+        if ( ! empty( $selected_ids ) ) {
+            if ( count( $selected_ids ) > 1000 ) {
+                \WP_CLI::error( 'Pass no more than 1000 attachment IDs per command.' );
+            }
+            $ids = $selected_ids;
+            $total = count( $selected_ids );
+            $selection_label = 'explicit attachment ID(s)';
+        } else {
+            [ $ids, $total ] = self::cli_bulk_candidate_ids( $after_id, $limit, $s );
+            $selection_label = 'enabled source-format attachment(s)';
+        }
+
+        \WP_CLI::log( sprintf( 'Target: %s · quality %d · backend %s.', $target_ext, (int) $s['quality'], (string) $s['backend'] ) );
+        $continuation = empty( $selected_ids ) && $total > count( $ids ) ? ' (continue later with --after-id=<last-ID>)' : '';
+        \WP_CLI::log( sprintf( 'Selected %d of %d %s%s.', count( $ids ), $total, $selection_label, $continuation ) );
+
+        if ( ! empty( $assoc_args['dry-run'] ) ) {
+            foreach ( $ids as $id ) {
+                $post = get_post( $id );
+                $file = get_attached_file( $id, true );
+                \WP_CLI::log( sprintf( '#%d · %s · %s', $id, $post ? (string) $post->post_mime_type : 'not an attachment', $file ? basename( (string) $file ) : 'no attached file' ) );
+            }
+            \WP_CLI::success( 'Dry run complete; no images or database records were changed.' );
+            return;
+        }
+
+        if ( empty( $ids ) ) {
+            \WP_CLI::success( 'No matching attachments to process.' );
+            return;
+        }
+
+        if ( empty( $assoc_args['yes'] ) ) {
+            \WP_CLI::confirm( sprintf( 'Convert up to %d attachment(s) to %s using the saved Wiwercy settings?', count( $ids ), $target_ext ), $assoc_args );
+        }
+
+        // Match the admin Bulk Conversion recovery behavior, but never mutate during dry-run.
+        $confirmed_count = count( $ids );
+        $repair = self::repair_interrupted_v020_migrations();
+        foreach ( $repair['messages'] as $repair_message ) {
+            \WP_CLI::log( (string) $repair_message );
+        }
+        if ( empty( $selected_ids ) ) {
+            [ $ids, $total ] = self::cli_bulk_candidate_ids( $after_id, $limit, $s );
+            if ( count( $ids ) !== $confirmed_count && empty( $assoc_args['yes'] ) ) {
+                \WP_CLI::confirm( sprintf( 'Recovery changed this batch to %d attachment(s). Continue?', count( $ids ) ), $assoc_args );
+            }
+        }
+        if ( empty( $ids ) ) {
+            if ( $repair['repaired'] > 0 ) {
+                \WP_CLI::success( 'Recovery completed. Run the command again to process the restored source attachments.' );
+                return;
+            }
+            \WP_CLI::success( 'No matching attachments to process.' );
+            return;
+        }
+
+        $stats = [ 'converted' => 0, 'skipped' => 0, 'failed' => 0 ];
+        foreach ( $ids as $id ) {
+            try {
+                $result = self::bulk_convert_attachment( (int) $id );
+            } catch ( \Throwable $e ) {
+                $result = [ 'status' => 'failed', 'message' => 'Caught PHP ' . get_class( $e ) . ': ' . $e->getMessage() ];
+            }
+
+            $status = isset( $result['status'] ) && in_array( $result['status'], [ 'converted', 'skipped', 'failed' ], true )
+                ? $result['status']
+                : 'failed';
+            $stats[ $status ]++;
+            if ( 'converted' !== $status ) {
+                self::log_cli_bulk_result( (int) $id, $result, $status, (string) $s['target'] );
+            }
+            \WP_CLI::log( sprintf( '#%d · %s · %s', $id, strtoupper( $status ), (string) ( $result['message'] ?? 'Unknown result' ) ) );
+            if ( function_exists( 'gc_collect_cycles' ) ) {
+                gc_collect_cycles();
+            }
+        }
+
+        \WP_CLI::log( sprintf( 'Results: %d converted · %d skipped · %d failed.', $stats['converted'], $stats['skipped'], $stats['failed'] ) );
+        if ( empty( $selected_ids ) && $total > count( $ids ) ) {
+            \WP_CLI::log( sprintf( 'Next page: wp wiwercy convert --after-id=%d --limit=%d', max( $ids ), $limit ) );
+        }
+        if ( $stats['failed'] > 0 ) {
+            \WP_CLI::error( 'One or more attachments failed. Review the output and the Conversions page.' );
+        }
+        \WP_CLI::success( 'Bulk conversion finished.' );
+    }
+
+    /**
+     * Returns an ID page and matching total for a CLI bulk operation.
+     *
+     * @param int   $after_id Continue after this attachment ID.
+     * @param int   $limit   Maximum IDs to return.
+     * @param array $settings Normalized plugin settings.
+     * @return array{0: array<int>, 1: int}
+     */
+    private static function cli_bulk_candidate_ids( int $after_id, int $limit, array $settings ): array {
+        $mimes = self::enabled_source_mimes( $settings );
+        if ( empty( $mimes ) ) {
+            return [ [], 0 ];
+        }
+
+        // Use WP_Query for MIME filtering and found_posts. The scoped WHERE filter
+        // adds the numeric cursor without assembling SQL from interpolated values.
+        $query = new \WP_Query();
+        $after_id_filter = static function ( string $where, \WP_Query $candidate_query ) use ( $query, $after_id ): string {
+            if ( $candidate_query !== $query || $after_id < 1 ) {
+                return $where;
+            }
+
+            global $wpdb;
+            return $where . $wpdb->prepare( ' AND %i.ID > %d', $wpdb->posts, $after_id );
+        };
+
+        add_filter( 'posts_where', $after_id_filter, 10, 2 );
+        try {
+            $query->query(
+                [
+                    'post_type'              => 'attachment',
+                    'post_status'            => 'inherit',
+                    'post_mime_type'         => $mimes,
+                    'posts_per_page'         => $limit,
+                    'orderby'                => 'ID',
+                    'order'                  => 'ASC',
+                    'fields'                 => 'ids',
+                    'no_found_rows'          => false,
+                    'cache_results'          => false,
+                    'update_post_meta_cache' => false,
+                    'update_post_term_cache' => false,
+                ]
+            );
+        } finally {
+            remove_filter( 'posts_where', $after_id_filter, 10 );
+        }
+
+        $ids = array_map( 'intval', (array) $query->posts );
+        return [ $ids, (int) $query->found_posts ];
+    }
+
+    /**
+     * Adds skipped/failed CLI attempts to the conversion history.
+     * Successful conversions are logged by bulk_convert_attachment().
+     *
+     * @param int    $attachment_id Attachment ID.
+     * @param array  $result        Conversion result.
+     * @param string $status        Normalized status.
+     * @param string $target        Configured output format.
+     */
+    private static function log_cli_bulk_result( int $attachment_id, array $result, string $status, string $target ): void {
+        $file = get_attached_file( $attachment_id, true );
+        $file = $file ? wp_normalize_path( $file ) : '';
+        $message = (string) ( $result['message'] ?? ucfirst( $status ) );
+        self::log( [
+            'attachment_id' => $attachment_id,
+            'source'        => 'bulk',
+            'file'          => $file ? basename( $file ) : '#' . $attachment_id,
+            'result'        => $message,
+            'status'        => $status,
+            'backend'       => (string) ( $result['backend'] ?? '' ),
+            'before'        => $file && is_file( $file ) ? (int) filesize( $file ) : 0,
+            'after'         => (int) ( $result['after'] ?? 0 ),
+            'target_format' => $target,
+            'message'       => $message,
         ] );
     }
 
