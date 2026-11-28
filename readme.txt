@@ -3,9 +3,9 @@ Contributors: wiwercy
 Donate link: https://www.paypal.com/donate/?hosted_button_id=N3LARLZHAUT7E
 Tags: avif, webp, image optimization, media library, performance
 Requires at least: 6.5
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 8.0
-Stable tag: 0.9.3
+Stable tag: 0.10.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -75,6 +75,10 @@ AVIF and WebP are output-only formats. JPEG XL is not a conversion input in 0.9.
 
 This can be expected. The plugin may keep the original when the converted image family is not smaller, when a source format is disabled, or when a file is not part of a managed WordPress attachment family.
 
+= How does Wiwercy work with WordPress 7.2? =
+
+Automatic conversion selects server-side processing. Disable it to allow native browser processing; reload existing editors after changing the setting. Finish uploads before bulk or CLI conversion.
+
 = Does Media Library conversion regenerate all image sizes? =
 
 No. Safe Family Migration intentionally converts only the files already present in the attachment metadata and preserves that existing size set 1:1. This avoids unexpectedly generating every size currently registered by themes or plugins.
@@ -117,6 +121,12 @@ Yes. From the WordPress installation directory, run `wp wiwercy convert --dry-ru
 
 == Changelog ==
 
+= 0.10.1 =
+* WordPress 7.2 compatibility update: automatic Wiwercy conversion uses the classic server-side upload pipeline on WordPress 7.1 and later.
+* Preserve native browser processing when automatic conversion is disabled; protect REST media create, sideload and finalize operations from premature conversion and deletion.
+* Preserve existing Safe Family Migration, Imagick/GD, WP-CLI and quality safeguards.
+* Added REST compatibility regression coverage and WordPress 7.2 RC3 CI environments.
+
 = 0.9.3 =
 * Bundled 14 interface translations for localized WordPress administration.
 * Added local translation catalog loading for the plugin.
@@ -137,13 +147,5 @@ Yes. From the WordPress installation directory, run `wp wiwercy convert --dry-ru
 * Removed obsolete directory screenshots that advertised retired inputs.
 
 = 0.9.0 =
-* Prepared the plugin for WordPress.org distribution.
-* Removed the bundled external GitHub update checker from the distributed plugin.
-* Added GPLv2-or-later licensing metadata and a full LICENSE file.
-* Reworked readme.txt for the WordPress.org Plugin Directory.
-* Added privacy and FAQ documentation.
-* Added WordPress.org submission-package validation, official Plugin Check CI and a compatibility test matrix.
-* Kept the existing safe conversion, rollback, localization and storage-diagnostics features.
-* Verified real uploads, thumbnails, source-family migration and recovery in four WordPress/PHP environments.
-* Fixed GD conversion responses on PHP 8.5 and strengthened metadata and post-reference recovery.
-
+* Prepared WordPress.org distribution, licensing, Plugin Check CI and compatibility testing.
+* Preserved safe migration, rollback and storage diagnostics.

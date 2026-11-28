@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Wiwercy Web Image Converter
  * Description: Converts WordPress images to AVIF or WebP with safe Media Library migration and local conversion backends.
- * Version: 0.9.3
+ * Version: 0.10.1
  * Author: Wiwercy
  * License: GPL v2 or later
  * License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -28,7 +28,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 if ( ! defined( 'WWIC_VERSION' ) ) {
-    define( 'WWIC_VERSION', '0.9.3' );
+    define( 'WWIC_VERSION', '0.10.1' );
 }
 
 require_once __DIR__ . '/includes/class-wwic-i18n.php';
@@ -58,6 +58,9 @@ final class Wiwercy_Web_Image_Converter {
     private const PREVIEW_NONCE_ACTION = 'wwic_quality_preview';
     private const V090_UPDATER_CLEANUP_OPTION = 'wwic_v090_updater_cleanup_done';
 
+    // Request-scoped guard, including internal REST dispatches and nested requests.
+    private static array $native_media_requests = [];
+
     public static function activate(): void {
         self::maybe_migrate_v01_options();
         self::cleanup_retired_source_settings();
@@ -78,6 +81,11 @@ final class Wiwercy_Web_Image_Converter {
         add_action( 'admin_enqueue_scripts', [ self::class, 'admin_enqueue_assets' ] );
         add_filter( 'plugin_action_links_' . plugin_basename( __FILE__ ), [ self::class, 'plugin_action_links' ] );
 
+        // WordPress 7.1+ can upload originals and derivatives in separate REST requests.
+        // Preserve Wiwercy's server-side conversion contract when auto-conversion is enabled.
+        add_filter( 'wp_client_side_media_processing_enabled', [ self::class, 'filter_client_media_processing' ], 100 );
+        add_filter( 'rest_request_before_callbacks', [ self::class, 'before_media_rest_request' ], 10, 3 );
+        add_filter( 'rest_request_after_callbacks', [ self::class, 'after_media_rest_request' ], 10, 3 );
         add_filter( 'wp_handle_upload', [ self::class, 'convert_upload' ], 20, 2 );
         add_filter( 'mime_types', [ self::class, 'allow_modern_mimes' ] );
         add_filter( 'upload_mimes', [ self::class, 'allow_modern_mimes' ] );
@@ -2760,7 +2768,47 @@ final class Wiwercy_Web_Image_Converter {
         }
     }
 
+    /**
+     * Keep core's native pipeline when automatic conversion is off.
+     * Never re-enable processing that core or another plugin already disabled.
+     */
+    public static function filter_client_media_processing( bool $enabled ): bool {
+        return $enabled && empty( self::settings()['enabled'] );
+    }
+
+    /**
+     * Protect native multi-request uploads and explicit REST format opt-outs,
+     * including stale editor sessions opened before the setting was changed.
+     * This does not modify authorization, request arguments, or core responses.
+     */
+    public static function before_media_rest_request( $response, array $handler, WP_REST_Request $request ) {
+        $route = untrailingslashit( $request->get_route() );
+        if ( 'POST' === $request->get_method() ) {
+            if (
+                preg_match( '#^/wp/v2/media/[0-9]+/(?:sideload|finalize)$#D', $route )
+                || ( '/wp/v2/media' === $route && (
+                    false === $request->get_param( 'generate_sub_sizes' )
+                    || false === $request->get_param( 'convert_format' )
+                ) )
+            ) {
+                self::$native_media_requests[ spl_object_id( $request ) ] = true;
+            }
+        }
+
+        return $response;
+    }
+
+    public static function after_media_rest_request( $response, array $handler, WP_REST_Request $request ) {
+        unset( self::$native_media_requests[ spl_object_id( $request ) ] );
+        return $response;
+    }
+
     public static function convert_upload( array $upload, string $context = 'upload' ): array {
+        // Do not rewrite file, MIME, URL or delete a core-managed original/sub-size.
+        if ( ! empty( self::$native_media_requests ) ) {
+            return $upload;
+        }
+
         if ( isset( $upload['error'] ) || empty( $upload['file'] ) || empty( $upload['type'] ) ) {
             return $upload;
         }
